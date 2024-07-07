@@ -41,6 +41,7 @@
 
 ### [map 2] l4d2_city17_02）
 * limit the pills position at event button/up the ladderr/elevator
+
 ![2001a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/71e7aefe-e507-43c2-84eb-c19d32a11dc6)
 ![2001b](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/36b1523a-60e0-4441-941b-dd114eac2ef0)
 ![2001c](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/80b19c32-14de-40ed-a1a4-40c59f80f2f8)
@@ -65,9 +66,78 @@
 ![2007](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/6314df35-c5bd-4475-9015-4aa67476139d)
 
 ### [map 3] l4d2_city17_03
+* limit the pills position at ruin building/broken stair/after event
+![3000](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/9a37558f-fd30-4066-9b29-86eefb7abe83)
+![3000b](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/0b739434-320a-46f3-9945-62d8048c8613)
+![3000c](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/084dc573-67cb-4986-97a3-dea95c91e3e2)
+* add a smg down the broken stair
+
+![3001](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/4e49c297-81f2-43d8-9103-70e1305a1005)
+* add lots of models round alarm car
+
+![3002](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/7ec090c0-9aec-4d2a-b988-190e05964b86)
+* add a Si ladder and box after ruin building
+
+![3002a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/9b168782-97a1-4c4f-a87f-7f76b6693c31)
+* add a Si ladder and 2 barrels down the ladder
+
+![3003](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/20ea58af-0487-4b08-8424-8ba3aa945f86)
+![3003a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/d1be5c7b-94f8-4bf7-a0a9-a4d49aa1d1f5)
+* add some post/barrels model before event
+
+![3004a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/9ccbdb42-b22b-4d66-b8f9-5f234d5ddc0d)
+![3004b](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/7f5fe14b-929a-4761-be65-80c579151cc2)
+* add some models before end safedoor
+
+![3005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/08ade5d8-6d2c-41a9-a8d5-29d29e1347fc)
 
 ### [map 4] l4d2_city17_04
+* limit the pills position at bridge event/crash house/minigun
+* unlock the pills number to 3
+
+![4000a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/1aa42036-8561-4dba-8d48-9fad8a668722)
+![4000b](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/391f1d17-13e1-41a8-b155-59ef15cf5ede)
+![4000c](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/7738dee3-95ca-49d7-b494-6d5f49848718)
+![4000d](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/1209e575-a836-4e38-9d08-110265e8dd44)
+
+* add some post models around street
+![4001](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/7ae50e8d-913b-4e6e-90b9-10d5a927ed18)
+* add 2 handrails before big bidge
+
+![4002](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/a5b38f06-30b0-49f8-a73e-a578c4e10ac6)
+* add 2 human ladders down the bridge event (enable entil Svv press event button)
+* there are about **23s** Svv need, from ground to big bridge
+
+![4003a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/f5fc8ca2-55df-4062-b08f-4615c8a9a40d)
+![4003b](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/11583ae7-8dcb-4df4-9fbf-7559e95fbf4d)
+* add 2 pipes after big bridge (Svv couldd use these get ground)
+
+![4004](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/23c4a270-4a97-4d70-a13f-c7d2b6f97aea)
+* add barricades, playwoods in the plane crash house
+
+![4005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/c24984fd-439c-4705-b574-8d65ace5f93b)
+* add a Si ladder in the plane crash house
+
+![4006](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/1a650342-34cb-45f2-8d92-245f4f2ad2c3)
 
 ### [map 5] l4d2_city17_05
+* limit the pills position near rescue track
+
+![5000](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/f7997d3a-06ac-47ef-93ac-ec518ba24229)
+* add a hittable car on square
+
+![5001](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/b90eebcc-ddcd-4adb-beed-b040aba86c98)
+* add door with the container
+
+![5002](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/6ec62d12-5635-4e4a-9bd9-ae6a68cd8d18)
+* fix the final barrel collsion
+
+![5003](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/4da70a2a-91ed-4b4f-89c7-00db5c48ab9c)
+* add a Si ladder near stair into train room
+
+![5004](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/faa050ce-bcb2-4b37-b797-a920cf4c0446)
+* fix an ai tank stuck spot
+
+![5005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/30171efa-fb97-4f0c-a6c3-17651d1d8b09)
 
 
