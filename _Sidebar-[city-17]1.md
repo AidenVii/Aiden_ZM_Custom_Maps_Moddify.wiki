@@ -15,7 +15,7 @@
 
 ## Main
 ### [map 1] l4d2_city17_01
-* remove random pills, limit the pills position around alarm car.
+* limit the pills position around alarm car
 
 ![m1-01](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/02a8f7f3-463e-4faa-86c5-05149c9d12c4)
 
@@ -39,9 +39,35 @@
 
 ![1005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/950bfca1-a141-496b-8aa2-00fb30501b65)
 
-### [map 2] l4d2_city17_02
+### [map 2] l4d2_city17_02）
+* limit the pills position at event button/up the ladderr/elevator
+![2001a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/71e7aefe-e507-43c2-84eb-c19d32a11dc6)
+![2001b](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/36b1523a-60e0-4441-941b-dd114eac2ef0)
+![2001c](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/80b19c32-14de-40ed-a1a4-40c59f80f2f8)
+* cancel the alarm sign collsion
+
+![2002](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/c9ec9fc4-9bac-4a64-b174-8cc558ed050a)
+* add handrails around event button
+
+![2003](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/b974c1f3-bcdc-4b5d-b5d9-68eedbc6d7e2)
+
+* add handrails/pipeset round long ladder
+![2004](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/28503c40-28dc-4daf-8994-ac189c0eb34e)
+![2004a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/15bc7e6c-53bd-4c54-ac49-366d9961374f)
+* add a table help svv round elevt (and improve light)
+
+![2005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/9ae37d4b-db31-40f0-b8d2-543fd94acad8)
+* add a box left elevt exit
+
+![2006](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/01e2dbbf-680e-46fb-8505-74c0252d7b5c)
+* glow the new-human-ladder , when they press event button
+
+![2007](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/6314df35-c5bd-4475-9015-4aa67476139d)
+
 ### [map 3] l4d2_city17_03
+
 ### [map 4] l4d2_city17_04
+
 ### [map 5] l4d2_city17_05
 
 
