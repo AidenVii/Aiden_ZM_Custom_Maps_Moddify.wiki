@@ -2,7 +2,7 @@
 ## [Home](home)
 
 ### [Aiden Index](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki#guide)
-### Zonemod Campaigns (Classic)
+### **Zonemod Campaigns (Classic)**
 [Changes Index](https://github.com/Derpduck/L4D2-Comp-Stripper-Rework/wiki/Map-Changes)
 
 ## Zonemod Campaigns (New)
@@ -20,7 +20,25 @@
 4. [l4d2_city17_04](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/City-17#map-4-l4d2_city17_04)
 5. [l4d2_city17_05](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/City-17#map-5-l4d2_city17_05)
 
+### **Energy Crisis**
+1. 
+2. 
+3. 
+4. 
+5. 
+
 ## Aiden Competetive Campaigns
 ### **Trip Day Match**
+1. 
+2. 
+3. 
+4. 
+5. 
+
 ### **No Echo Match**
+1. 
+2. 
+3. 
+4. 
+5. 
 
