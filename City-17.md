@@ -127,6 +127,10 @@
 ### [map 5] l4d2_city17_05
 > set set the pills number to 4
 
+> reset the finale script
+* orgin stages : [2panic + 12s + 1tank + 12s + 2panic + 15s + 1tank + 10s]
+* rework stages : [2panic + 12s + 1tank + 15s + 1panic + 10s]
+
 * limit the pills position near rescue track
 
 ![5000](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/f7997d3a-06ac-47ef-93ac-ec518ba24229)
