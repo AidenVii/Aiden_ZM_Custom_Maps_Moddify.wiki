@@ -88,7 +88,6 @@
 ![3003a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/d1be5c7b-94f8-4bf7-a0a9-a4d49aa1d1f5)
 * add some post/barrels model before event
 
-![3004a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/9ccbdb42-b22b-4d66-b8f9-5f234d5ddc0d)
 ![3004b](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/7f5fe14b-929a-4761-be65-80c579151cc2)
 * add some models before end safedoor
 
@@ -125,13 +124,15 @@
 ![4006](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/1a650342-34cb-45f2-8d92-245f4f2ad2c3)
 
 ### [map 5] l4d2_city17_05
-> set set the pills number to 4
+> set the pills number to 3
 
 > reset the finale script
 * orgin stages : [2panic + 12s + 1tank + 12s + 2panic + 15s + 1tank + 10s]
 * rework stages : [2panic + 12s + 1tank + 15s + 1panic + 10s]
 
-* limit the pills position near rescue track
+> reset the distance score to 700
+
+* limit the pills position ,2 on the platform/ 1 on rescue track
 
 ![5000](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/f7997d3a-06ac-47ef-93ac-ec518ba24229)
 * add a hittable car on square
