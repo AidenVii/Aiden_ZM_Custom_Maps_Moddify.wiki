@@ -39,7 +39,7 @@
 
 ![1005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/950bfca1-a141-496b-8aa2-00fb30501b65)
 
-### [map 2] l4d2_city17_02）
+### [map 2] l4d2_city17_02
 * limit the pills position at event button/up the ladderr/elevator
 
 ![2001a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/71e7aefe-e507-43c2-84eb-c19d32a11dc6)
