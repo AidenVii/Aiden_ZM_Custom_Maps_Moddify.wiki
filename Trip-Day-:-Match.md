@@ -1,3 +1,8 @@
+## Links
+* Gitee (中/En) : https://gitee.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wikis/Trip%20Day%20:%20Match
+* Github (En) : https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/Trip-Day-%3A-Match
+* Bilibili (中文) : https://www.bilibili.com/read/cv36251617
+
 ## Main
 ### [map 1] tripday_new_m1
 
