@@ -29,11 +29,11 @@
 
 ## Aiden Competetive Campaigns
 ### **Trip Day Match**
-1. 
-2. 
-3. 
-4. 
-5. 
+1. [tripday_new_m1](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/Trip-Day-:-Match#map-1-tripday_new_m1)
+2. [tripday_new_m2](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/Trip-Day-:-Match#map-2-tripday_new_m2)
+3. [tripday_new_m3](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/Trip-Day-:-Match#map-3-tripday_new_m3)
+4. [tripday_new_m4](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/Trip-Day-:-Match#map-4-tripday_new_m4)
+5. [tripday_new_m5](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki/Trip-Day-:-Match#map-5-tripday_new_m5)
 
 ### **No Echo Match**
 1. 
