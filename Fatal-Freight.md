@@ -1,3 +1,8 @@
+**Links**
+* Gitee (中/En) : https://gitee.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wikis
+* Github (En) : https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki
+* Bilibili (中文) : https://www.bilibili.com/read/readlist/rl812893
+
 ## Main
 ### [map 1] l4d2_ff01_woods
 > remove too random pills
