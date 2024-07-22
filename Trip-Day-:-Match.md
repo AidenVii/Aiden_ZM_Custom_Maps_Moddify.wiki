@@ -19,7 +19,7 @@
 * parking area
 
 ![103](https://github.com/user-attachments/assets/daccfe68-6577-424c-8481-bf96a34c1cc5)
-* small factory
+* small warehouse
 
 ![105](https://github.com/user-attachments/assets/2a97b0d6-ee6a-40dd-8293-c2e7c1ffefc4)
 * event area
@@ -47,7 +47,7 @@
 * tracks area
 
 ![203](https://github.com/user-attachments/assets/f8a22b27-774f-4b5c-8b05-267856b75ae5)
-* big factory
+* big warehouse
 
 > pain pills area :
 
@@ -58,7 +58,7 @@
 * event area
 
 ![200b](https://github.com/user-attachments/assets/a5d352b8-8211-40a2-8a66-bd14378d3e96)
-* big factory
+* big warehouse
 
 ![200c](https://github.com/user-attachments/assets/beed51c1-13bf-4fb6-8f0b-9f40655aa0e1)
 * after the ladder
@@ -124,7 +124,7 @@
 * clothing shop
 
 ![405](https://github.com/user-attachments/assets/9c612063-ac8c-4cc7-9308-c94921777235)
-* small factory
+* small warehouse
 
 ![406](https://github.com/user-attachments/assets/5cdc136e-944e-4f3c-bed1-cc02b9fe9381)
 * parking area
@@ -145,9 +145,9 @@
 
 ### [map 5] tripday_new_m5
 
-> tank-ban-range : late 52-100 0 (as %)
+> tank-ban-range : late 52-100 (as %)
 
-> level infomation : 600 distance / 3 pills / defend finale / 2 tank
+> level infomation : 600 distance / 3 pills / defend finale / 2 tanks
 
 > tank-fight area :
 
