@@ -13,8 +13,17 @@
 6. GH address https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/commit/2ef88191222ab99a123ff1f8e45c5a17e5323708
 7. It will be submitted in 1 weeks, during which we hope you can download the change package to help test the feedback
 
+**Links**
+* Gitee (中/En) : https://gitee.com/AidenVii/versus_map_guide/wikis
+* Github (En) : https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/wiki
+* Bilibili (中文) : https://www.bilibili.com/read/readlist/rl812893
+
 ## Main
 ### [map 1] l4d2_city17_01
+> remove too random pills
+
+> tank-ban-range : none
+
 * limit the pills position around alarm car
 
 ![m1-01](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/02a8f7f3-463e-4faa-86c5-05149c9d12c4)
@@ -40,6 +49,12 @@
 ![1005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/950bfca1-a141-496b-8aa2-00fb30501b65)
 
 ### [map 2] l4d2_city17_02
+> remove too random pills
+
+> tank-ban-range : [unfair]0%-80%
+
+> block the spit damage in elevator
+
 * limit the pills position at event button/up the ladderr/elevator
 
 ![2001a](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/71e7aefe-e507-43c2-84eb-c19d32a11dc6)
@@ -67,6 +82,10 @@
 ![2007](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/6314df35-c5bd-4475-9015-4aa67476139d)
 
 ### [map 3] l4d2_city17_03
+> remove too random pills
+
+> tank-ban-range : [building]55%-68%
+
 > remove the storm effect and logic relays
 
 * limit the pills position at ruin building/broken stair/after event
@@ -94,6 +113,10 @@
 ![3005](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/08ade5d8-6d2c-41a9-a8d5-29d29e1347fc)
 
 ### [map 4] l4d2_city17_04
+> remove too random pills
+
+> tank-ban-range : [building]25%-68%
+
 > set the pills number to 3
 
 * limit the pills position at bridge event/crash house/minigun
@@ -124,6 +147,8 @@
 ![4006](https://github.com/AidenVii/Aiden_ZM_Custom_Maps_Moddify/assets/48006618/1a650342-34cb-45f2-8d92-245f4f2ad2c3)
 
 ### [map 5] l4d2_city17_05
+> remove too random pills
+
 > set the pills number to 3
 
 > reset the finale script
